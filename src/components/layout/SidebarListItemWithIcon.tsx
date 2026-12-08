@@ -1,20 +1,21 @@
-import { ListItemButton } from '@mui/material';
-import ListItem from '@mui/material/ListItem';
+import { ListItemButton, ListItemText, ListItem, ListItemIcon, Link } from '@mui/material';
 import type { ComponentType } from 'react';
 
-type props = {
+type Props = {
     title: string,
     icon: ComponentType,
     url: string,
-    titleVisible: boolean,
-    align: 'left' | 'center' | 'right',
+    titleVisible: boolean | null,
 }
 
-export default function SidebarListItemWithIcon({ title, icon: Icon, url, titleVisible = true, align = 'left' }: props) {
+export default function SidebarListItemWithIcon({ title, icon: Icon, url, titleVisible = true }: Props) {
     return (
-        <ListItem>
-            <ListItemButton>
-                <Icon/>
+        <ListItem sx={{width: '100%', p: 0}}>
+            <ListItemButton component={Link} href={url} sx={{width: '100%'}}>
+                <ListItemIcon>
+                    <Icon />
+                </ListItemIcon>
+                {titleVisible && <ListItemText primary={title} />}
             </ListItemButton>
         </ListItem>
     )

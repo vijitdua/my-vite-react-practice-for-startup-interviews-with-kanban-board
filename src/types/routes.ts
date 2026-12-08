@@ -4,6 +4,7 @@ type Route = {
     location: `/${string}`,
     name: string,
     rootComponent: ComponentType,
+    icon: ComponentType,
 }
 
 type Routes = Route[]

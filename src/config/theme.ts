@@ -17,6 +17,15 @@ const border = "#27272a";
 
 
 const themeOptions: ThemeOptions = {
+  breakpoints: {
+    values: {
+      xs: 0,
+      sm: 880,
+      md: 1320,
+      lg: 1600,
+      xl: 1920,
+    },
+  },
 
   palette: {
 
@@ -82,18 +91,6 @@ const themeOptions: ThemeOptions = {
       selected: "rgba(255, 255, 255, 0.08)",
     },
   },
-
-
-  breakpoints: {
-    values: {
-      xs: 0,
-      sm: 880,
-      md: 1320,
-      lg: 1600,
-      xl: 1920,
-    },
-  },
-
 
   typography: {
 

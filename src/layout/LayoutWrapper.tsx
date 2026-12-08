@@ -1,5 +1,6 @@
 import { Box } from '@mui/material';
 import LeftSidebar from '../components/layout/LeftSidebar';
+import { routes } from '../config/routes';
 
 export default function LayoutWrapper({ children }) {
 
@@ -11,7 +12,7 @@ export default function LayoutWrapper({ children }) {
             width: '100vw',
             overflow: 'hidden',
         }}>
-            <LeftSidebar/>
+            <LeftSidebar items={routes}/>
             {children}
         </Box>
     )

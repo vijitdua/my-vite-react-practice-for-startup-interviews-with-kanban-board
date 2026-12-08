@@ -5,19 +5,15 @@ import LayoutWrapper from '../layout/LayoutWrapper';
 export default function Router() {
 
     return (
-        <>
-            <BrowserRouter>
-                <Routes>
-                    {routes.map(({ location, rootComponent: Page }) =>
-                        <Route path={location} element={
-                            <LayoutWrapper>
-                                <Page />
-                            </LayoutWrapper>
-                        } />
-                    )}
-                </Routes>
-            </BrowserRouter>
-        </>
+        <BrowserRouter>
+            <Routes>
+                {routes.map(({ location, rootComponent: Page }) =>
+                    <Route key={location} path={location} element={
+                        <Page />
+                    } />
+                )}
+            </Routes>
+        </BrowserRouter>
     )
 
 }
